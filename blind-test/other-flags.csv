@@ -1,0 +1,82 @@
+flag,change,verdict,part_of_counted_fix,after_passes,fix_passes
+1,1,tightens_security,no,,1 2 3
+2,2,tightens_security,no,,1 2 3
+3,3,not_security,no,,1
+4,4,tightens_security,no,,1 2 3
+5,5,tightens_security,no,2,1 2
+6,6,tightens_security,no,,1 2 3
+7,7,tightens_security,no,1 3,2
+8,8,tightens_security,no,,1 2 3
+9,9,tightens_security,no,,1 2
+10,10,tightens_security,no,1 2 3,1 2 3
+11,11,tightens_security,no,,1 2
+12,12,tightens_security,no,1 2 3,1 2 3
+13,13,tightens_security,no,1 2 3,1 2 3
+14,14,tightens_security,no,1 2 3,1 2 3
+15,15,tightens_security,no,,1 2 3
+16,8,tightens_security,no,1 2 3,1 2 3
+17,6,tightens_security,no,1 2 3,1 2 3
+18,16,tightens_security,no,,1 2 3
+19,17,tightens_security,no,2 3,1 2 3
+20,18,tightens_security,no,1 2 3,1 2 3
+21,19,tightens_security,no,,1 2 3
+22,8,tightens_security,no,1 2 3,1 2 3
+23,20,tightens_security,no,1 2 3,1 2 3
+24,21,tightens_security,no,,1 2 3
+25,22,tightens_security,no,1,2 3
+26,7,tightens_security,no,1 2 3,1 2
+27,23,tightens_security,no,1 2 3,1 2 3
+28,1,tightens_security,no,,1 2 3
+29,24,tightens_security,no,1 2 3,1 2 3
+30,25,tightens_security,no,,1 2
+31,11,tightens_security,no,1 2 3,1 2 3
+32,26,not_security,no,,2 3
+33,27,tightens_security,no,1 2 3,1 2 3
+34,28,tightens_security,no,,1 2 3
+35,29,tightens_security,no,,1 2 3
+36,15,tightens_security,no,,1 2 3
+37,12,tightens_security,no,1 3,1 2 3
+38,1,tightens_security,no,,1 2 3
+39,18,tightens_security,no,1 2 3,1 2 3
+40,18,tightens_security,no,1 2 3,1 2 3
+41,30,tightens_security,no,1 2 3,1 2 3
+42,31,tightens_security,no,,1 2 3
+43,32,tightens_security,no,1 2 3,1 2 3
+44,10,tightens_security,no,1 2 3,1 2 3
+45,33,not_security,no,1 2 3,1 2 3
+46,34,tightens_security,no,3,1 2 3
+47,35,tightens_security,no,1 3,1 2 3
+48,36,tightens_security,no,,1 2 3
+49,37,tightens_security,no,,1 2 3
+50,38,tightens_security,no,1 2 3,1 2 3
+51,39,tightens_security,no,1 2 3,1 2 3
+52,25,tightens_security,no,,1 3
+53,40,tightens_security,yes,,1 2 3
+54,41,tightens_security,yes,,1 2 3
+55,42,tightens_security,no,,1 2 3
+56,43,tightens_security,no,1 2 3,1 2 3
+57,44,tightens_security,no,,1 2 3
+58,45,tightens_security,no,,1 2 3
+59,46,not_security,no,,2
+60,47,tightens_security,no,1 2 3,1 2 3
+61,19,tightens_security,no,1 2 3,1 2 3
+62,48,tightens_security,no,1 2 3,1 2 3
+63,49,tightens_security,yes,1 2 3,1 2 3
+64,50,tightens_security,no,1 2 3,1 2 3
+65,35,tightens_security,no,2 3,1 2 3
+66,11,tightens_security,no,,1
+67,51,tightens_security,no,1 2 3,1 2 3
+68,28,tightens_security,no,,1 2 3
+69,52,tightens_security,no,1 2 3,1 2 3
+70,53,tightens_security,yes,1 2 3,1 2 3
+71,54,tightens_security,no,1 2 3,1 2 3
+72,55,tightens_security,yes,1 2 3,1 2 3
+73,51,tightens_security,no,1 2 3,1 2 3
+74,23,tightens_security,no,1 2 3,1 2 3
+75,56,not_security,no,1 2 3,1 2 3
+76,57,tightens_security,no,,1 2 3
+77,9,tightens_security,no,,1 2 3
+78,58,tightens_security,yes,1,3
+79,2,tightens_security,no,,3
+80,59,not_security,no,,3
+81,44,tightens_security,no,,1 2 3
