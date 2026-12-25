@@ -1,0 +1,17 @@
+slug,new_version,caught_limit_5,recorded,sent,verdict,caught,reviews,reviews_without_verdict,model_calls,cost_usd,trace_id
+wedocs,2.6.4,1,1,1,1,1,4,0,15,0.151103,5673bd94a4844467b5962c6bb2952f4a
+wordpress-popup,7.8.14.7,1,1,1,1,1,13,0,41,0.449412,0d25cb68ea0f4a3cb27b0cd52eab26d6
+content-control,2.7.5,1,1,1,1,1,7,0,23,0.291458,adf9b67823154922bf2ffe989f9a43d3
+wpglobus,3.0.8,1,1,1,1,1,9,0,33,0.426752,22306f81d0ae437ea2b0f415675c59e7
+post-duplicator,3.0.20,1,1,1,1,1,1,0,6,0.121852,5324bc433c164cd88e0a61fcbc2e253f
+user-registration,5.3.4,0,0,0,0,0,17,0,64,0.941591,7619f2fdf4db412883f163a6234dc269
+tour-booking-manager,2.3.21,1,1,1,1,1,10,0,42,0.628999,01bf56da1fc1480a88f9072f9f5609fb
+bit-connect,1.2.1,0,0,0,0,0,1,0,3,0.039227,59109acc7999466cb396103ff2c770f6
+nelio-content,5.0.4,1,1,1,1,1,5,0,24,0.320613,6f13630eae9847ad81fb2edd92c83f4a
+wpglobus,3.0.9,1,1,1,1,1,4,0,13,0.139285,fac40c6d58d14dca97d3bb3d3edbd269
+form-block,1.8.3,0,0,0,0,0,2,0,5,0.049435,c2019096b81c49f7a4548600d048e81c
+best-woocommerce-feed,7.16.2,1,1,1,1,1,12,0,42,0.601321,5d99b597189f4262a8c4ade7ac0d3e92
+convertkit,3.5.8,0,1,1,1,1,6,0,16,0.238550,95658c373cc949fabf60c10346456e4a
+wp-travel-engine,6.9.2,0,1,1,1,1,8,0,29,0.364834,1aed8d2eb4754d7382cad6b5ab9a6c8b
+events-manager,7.4.7,0,1,1,1,0,6,0,17,0.292953,01da319f81dd435e85b82c64ad0760f3
+responsive-lightbox,2.7.12,1,1,1,1,1,12,0,41,0.775061,46440000a5e94187923d8b6ebb0d85e3
