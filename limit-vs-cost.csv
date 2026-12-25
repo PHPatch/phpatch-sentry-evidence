@@ -1,0 +1,13 @@
+set,fix_record_limit,updates,caught,cost_per_update_usd_with_cache,cost_per_update_usd_without_cache_calculated,model_calls
+first ten,0,10,0,0.0294,0.0529,31
+first ten,1,10,7,0.0755,0.1349,70
+first ten,2,10,7,0.1173,0.2216,106
+first ten,3,10,8,0.1541,0.2901,137
+first ten,4,10,8,0.1916,0.3636,171
+first ten,5,10,8,0.2148,0.411,191
+fresh six,0,6,0,0.0433,0.0612,21
+fresh six,1,6,1,0.1017,0.1679,46
+fresh six,2,6,1,0.1217,0.1969,55
+fresh six,3,6,2,0.1408,0.2245,64
+fresh six,4,6,2,0.1704,0.2816,78
+fresh six,5,6,2,0.1932,0.3146,88

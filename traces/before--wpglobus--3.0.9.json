@@ -1,0 +1,86 @@
+{
+ "plugin": "wpglobus",
+ "version_old": "3.0.8",
+ "version_new": "3.0.9",
+ "trace_id": "3858748e88be4b86b2066165e5694ea9",
+ "sentry_environment": "known-fixes",
+ "agent_build": "1.2.8-tracing.4",
+ "started_at": "2026-12-22T16:10:39.398Z",
+ "span_count": 9,
+ "model_calls": 0,
+ "tool_errors": 0,
+ "spans": [
+  {
+   "span_id": "94ce7d2a",
+   "op": "gen_ai.invoke_agent",
+   "name": "invoke_agent phpatch-triage",
+   "start_ms": 0,
+   "duration_ms": 753.05
+  },
+  {
+   "span_id": "bdf30d07",
+   "parent_span_id": "94ce7d2a",
+   "op": "gen_ai.execute_tool",
+   "name": "execute_tool stage_pair",
+   "start_ms": 0.1,
+   "duration_ms": 618.2
+  },
+  {
+   "span_id": "b748966e",
+   "parent_span_id": "94ce7d2a",
+   "op": "gen_ai.execute_tool",
+   "name": "execute_tool run_diffhunt",
+   "start_ms": 618.9,
+   "duration_ms": 134.2
+  },
+  {
+   "span_id": "8b6907db",
+   "parent_span_id": "b748966e",
+   "op": "phpatch.diffhunt.fetch",
+   "name": "diffhunt fetch",
+   "start_ms": 696.5,
+   "duration_ms": 8.24
+  },
+  {
+   "span_id": "a754100b",
+   "parent_span_id": "b748966e",
+   "op": "phpatch.diffhunt.diff",
+   "name": "diffhunt diff",
+   "start_ms": 704.8,
+   "duration_ms": 22.23
+  },
+  {
+   "span_id": "ac33480e",
+   "parent_span_id": "b748966e",
+   "op": "phpatch.diffhunt.rules",
+   "name": "diffhunt rules",
+   "start_ms": 727,
+   "duration_ms": 20.13
+  },
+  {
+   "span_id": "b3626803",
+   "parent_span_id": "b748966e",
+   "op": "phpatch.diffhunt.score",
+   "name": "diffhunt score",
+   "start_ms": 747.1,
+   "duration_ms": 0.05
+  },
+  {
+   "span_id": "b5b080e8",
+   "parent_span_id": "b748966e",
+   "op": "phpatch.diffhunt.write",
+   "name": "diffhunt write",
+   "start_ms": 747.2,
+   "duration_ms": 0.55
+  },
+  {
+   "span_id": "aa291f3a",
+   "parent_span_id": "94ce7d2a",
+   "op": "phpatch.tally",
+   "name": "tally verdicts",
+   "start_ms": 753.3,
+   "duration_ms": 0.02
+  }
+ ],
+ "run": "before"
+}

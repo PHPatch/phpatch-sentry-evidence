@@ -1,0 +1,432 @@
+{
+ "plugin": "user-registration",
+ "version_old": "5.3.3",
+ "version_new": "5.3.4",
+ "trace_id": "92118deff2444ea3a4df9bc23fe38292",
+ "sentry_environment": "known-fixes",
+ "agent_build": "1.2.8-tracing.4",
+ "started_at": "2026-12-22T16:09:38.790Z",
+ "span_count": 44,
+ "model_calls": 14,
+ "tool_errors": 0,
+ "spans": [
+  {
+   "span_id": "823bcf09",
+   "op": "gen_ai.invoke_agent",
+   "name": "invoke_agent phpatch-triage",
+   "start_ms": 0,
+   "duration_ms": 34957.49
+  },
+  {
+   "span_id": "93a85034",
+   "parent_span_id": "823bcf09",
+   "op": "gen_ai.execute_tool",
+   "name": "execute_tool stage_pair",
+   "start_ms": 0.1,
+   "duration_ms": 1236.72
+  },
+  {
+   "span_id": "bf0091b9",
+   "parent_span_id": "823bcf09",
+   "op": "gen_ai.execute_tool",
+   "name": "execute_tool run_diffhunt",
+   "start_ms": 1237.1,
+   "duration_ms": 1236.55
+  },
+  {
+   "span_id": "902e530e",
+   "parent_span_id": "bf0091b9",
+   "op": "phpatch.diffhunt.fetch",
+   "name": "diffhunt fetch",
+   "start_ms": 1290.7,
+   "duration_ms": 47.96
+  },
+  {
+   "span_id": "a310350d",
+   "parent_span_id": "bf0091b9",
+   "op": "phpatch.diffhunt.diff",
+   "name": "diffhunt diff",
+   "start_ms": 1338.7,
+   "duration_ms": 210.88
+  },
+  {
+   "span_id": "b3c283b3",
+   "parent_span_id": "bf0091b9",
+   "op": "phpatch.diffhunt.rules",
+   "name": "diffhunt rules",
+   "start_ms": 1549.5,
+   "duration_ms": 901.29
+  },
+  {
+   "span_id": "91ef29e3",
+   "parent_span_id": "bf0091b9",
+   "op": "phpatch.diffhunt.score",
+   "name": "diffhunt score",
+   "start_ms": 2450.8,
+   "duration_ms": 4.44
+  },
+  {
+   "span_id": "bedc8353",
+   "parent_span_id": "bf0091b9",
+   "op": "phpatch.diffhunt.write",
+   "name": "diffhunt write",
+   "start_ms": 2455.3,
+   "duration_ms": 7.17
+  },
+  {
+   "span_id": "8c54fbd4",
+   "parent_span_id": "823bcf09",
+   "op": "phpatch.triage",
+   "name": "triage #126 auth_check_removed",
+   "start_ms": 2493,
+   "duration_ms": 8914.13,
+   "verdict": "false_alarm",
+   "outcome": "verdict"
+  },
+  {
+   "span_id": "b38b782f",
+   "parent_span_id": "8c54fbd4",
+   "op": "gen_ai.chat",
+   "name": "chat claude-opus-5-5",
+   "start_ms": 2493.1,
+   "duration_ms": 2506.38,
+   "input_tokens": 1541,
+   "cached_input_tokens": 1078,
+   "output_tokens": 196,
+   "cost_usd": 0.0064466
+  },
+  {
+   "span_id": "a4c48b4c",
+   "parent_span_id": "8c54fbd4",
+   "op": "gen_ai.execute_tool",
+   "name": "execute_tool read_code",
+   "start_ms": 4999.7,
+   "duration_ms": 0.4
+  },
+  {
+   "span_id": "88fa9323",
+   "parent_span_id": "8c54fbd4",
+   "op": "gen_ai.execute_tool",
+   "name": "execute_tool find_function",
+   "start_ms": 5000.2,
+   "duration_ms": 55.58
+  },
+  {
+   "span_id": "99ca0f12",
+   "parent_span_id": "8c54fbd4",
+   "op": "gen_ai.chat",
+   "name": "chat claude-opus-5-5",
+   "start_ms": 5056,
+   "duration_ms": 6350.06,
+   "input_tokens": 4353,
+   "cached_input_tokens": 1537,
+   "output_tokens": 642,
+   "cost_usd": 0.0272254
+  },
+  {
+   "span_id": "92f5e0b6",
+   "parent_span_id": "8c54fbd4",
+   "op": "gen_ai.execute_tool",
+   "name": "execute_tool submit_verdict",
+   "start_ms": 11406.7,
+   "duration_ms": 0.07
+  },
+  {
+   "span_id": "b0ef7a56",
+   "parent_span_id": "823bcf09",
+   "op": "phpatch.triage",
+   "name": "triage #127 auth_check_removed",
+   "start_ms": 11407.6,
+   "duration_ms": 4709.36,
+   "verdict": "false_alarm",
+   "outcome": "verdict"
+  },
+  {
+   "span_id": "b4254c31",
+   "parent_span_id": "b0ef7a56",
+   "op": "gen_ai.chat",
+   "name": "chat claude-opus-5-5",
+   "start_ms": 11407.9,
+   "duration_ms": 1535.25,
+   "input_tokens": 2206,
+   "cached_input_tokens": 1078,
+   "output_tokens": 69,
+   "cost_usd": 0.0072316
+  },
+  {
+   "span_id": "8bc6ed20",
+   "parent_span_id": "b0ef7a56",
+   "op": "gen_ai.execute_tool",
+   "name": "execute_tool find_function",
+   "start_ms": 12943.7,
+   "duration_ms": 46.99
+  },
+  {
+   "span_id": "9e65c33e",
+   "parent_span_id": "b0ef7a56",
+   "op": "gen_ai.chat",
+   "name": "chat claude-opus-5-5",
+   "start_ms": 12990.9,
+   "duration_ms": 1075.19,
+   "input_tokens": 2739,
+   "cached_input_tokens": 2202,
+   "output_tokens": 74,
+   "cost_usd": 0.0046034
+  },
+  {
+   "span_id": "943c7971",
+   "parent_span_id": "b0ef7a56",
+   "op": "gen_ai.execute_tool",
+   "name": "execute_tool find_function",
+   "start_ms": 14066.7,
+   "duration_ms": 43.08
+  },
+  {
+   "span_id": "994c7b87",
+   "parent_span_id": "b0ef7a56",
+   "op": "gen_ai.chat",
+   "name": "chat claude-opus-5-5",
+   "start_ms": 14110,
+   "duration_ms": 2006.09,
+   "input_tokens": 2929,
+   "cached_input_tokens": 2737,
+   "output_tokens": 184,
+   "cost_usd": 0.0051854
+  },
+  {
+   "span_id": "93f885c5",
+   "parent_span_id": "b0ef7a56",
+   "op": "gen_ai.execute_tool",
+   "name": "execute_tool submit_verdict",
+   "start_ms": 16116.7,
+   "duration_ms": 0.07
+  },
+  {
+   "span_id": "a275c3a7",
+   "parent_span_id": "823bcf09",
+   "op": "phpatch.triage",
+   "name": "triage #128 auth_check_removed",
+   "start_ms": 16117.4,
+   "duration_ms": 7679.28,
+   "verdict": "false_alarm",
+   "outcome": "verdict"
+  },
+  {
+   "span_id": "a6aabfe7",
+   "parent_span_id": "a275c3a7",
+   "op": "gen_ai.chat",
+   "name": "chat claude-opus-5-5",
+   "start_ms": 16117.7,
+   "duration_ms": 2660.5,
+   "input_tokens": 2018,
+   "cached_input_tokens": 1078,
+   "output_tokens": 214,
+   "cost_usd": 0.0091916
+  },
+  {
+   "span_id": "833a59e3",
+   "parent_span_id": "a275c3a7",
+   "op": "gen_ai.execute_tool",
+   "name": "execute_tool grep_tree",
+   "start_ms": 18778.8,
+   "duration_ms": 95.8
+  },
+  {
+   "span_id": "9394d9aa",
+   "parent_span_id": "a275c3a7",
+   "op": "gen_ai.execute_tool",
+   "name": "execute_tool read_code",
+   "start_ms": 18874.7,
+   "duration_ms": 0.21
+  },
+  {
+   "span_id": "a2079707",
+   "parent_span_id": "a275c3a7",
+   "op": "gen_ai.chat",
+   "name": "chat claude-opus-5-5",
+   "start_ms": 18875,
+   "duration_ms": 1587.15,
+   "input_tokens": 2848,
+   "cached_input_tokens": 2014,
+   "output_tokens": 69,
+   "cost_usd": 0.0059508
+  },
+  {
+   "span_id": "8eca7740",
+   "parent_span_id": "a275c3a7",
+   "op": "gen_ai.execute_tool",
+   "name": "execute_tool find_function",
+   "start_ms": 20462.4,
+   "duration_ms": 45.09
+  },
+  {
+   "span_id": "87c52c0d",
+   "parent_span_id": "a275c3a7",
+   "op": "gen_ai.chat",
+   "name": "chat claude-opus-5-5",
+   "start_ms": 20507.7,
+   "duration_ms": 1157.52,
+   "input_tokens": 3381,
+   "cached_input_tokens": 2846,
+   "output_tokens": 74,
+   "cost_usd": 0.0047222
+  },
+  {
+   "span_id": "81d9f0a6",
+   "parent_span_id": "a275c3a7",
+   "op": "gen_ai.execute_tool",
+   "name": "execute_tool find_function",
+   "start_ms": 21665.8,
+   "duration_ms": 39.27
+  },
+  {
+   "span_id": "91f9f953",
+   "parent_span_id": "a275c3a7",
+   "op": "gen_ai.chat",
+   "name": "chat claude-opus-5-5",
+   "start_ms": 21705.3,
+   "duration_ms": 2090.57,
+   "input_tokens": 3571,
+   "cached_input_tokens": 3379,
+   "output_tokens": 178,
+   "cost_usd": 0.0051938
+  },
+  {
+   "span_id": "9db88b8a",
+   "parent_span_id": "a275c3a7",
+   "op": "gen_ai.execute_tool",
+   "name": "execute_tool submit_verdict",
+   "start_ms": 23796.5,
+   "duration_ms": 0.07
+  },
+  {
+   "span_id": "a7b6436f",
+   "parent_span_id": "823bcf09",
+   "op": "phpatch.triage",
+   "name": "triage #129 auth_check_removed",
+   "start_ms": 23797.2,
+   "duration_ms": 5944.21,
+   "verdict": "false_alarm",
+   "outcome": "verdict"
+  },
+  {
+   "span_id": "82b77034",
+   "parent_span_id": "a7b6436f",
+   "op": "gen_ai.chat",
+   "name": "chat claude-opus-5-5",
+   "start_ms": 23797.6,
+   "duration_ms": 1532.62,
+   "input_tokens": 3403,
+   "cached_input_tokens": 1078,
+   "output_tokens": 118,
+   "cost_usd": 0.0141966
+  },
+  {
+   "span_id": "a096ff90",
+   "parent_span_id": "a7b6436f",
+   "op": "gen_ai.execute_tool",
+   "name": "execute_tool grep_tree",
+   "start_ms": 25334.2,
+   "duration_ms": 95.09
+  },
+  {
+   "span_id": "89bad1d7",
+   "parent_span_id": "a7b6436f",
+   "op": "gen_ai.chat",
+   "name": "chat claude-opus-5-5",
+   "start_ms": 25429.7,
+   "duration_ms": 1726.7,
+   "input_tokens": 4078,
+   "cached_input_tokens": 3399,
+   "output_tokens": 149,
+   "cost_usd": 0.0070528
+  },
+  {
+   "span_id": "8e9ffbdc",
+   "parent_span_id": "a7b6436f",
+   "op": "gen_ai.execute_tool",
+   "name": "execute_tool read_code",
+   "start_ms": 27160.5,
+   "duration_ms": 1.14
+  },
+  {
+   "span_id": "a2a03823",
+   "parent_span_id": "a7b6436f",
+   "op": "gen_ai.chat",
+   "name": "chat claude-opus-5-5",
+   "start_ms": 27162.4,
+   "duration_ms": 2585.19,
+   "input_tokens": 5384,
+   "cached_input_tokens": 4076,
+   "output_tokens": 242,
+   "cost_usd": 0.0121932
+  },
+  {
+   "span_id": "bbbc2b8c",
+   "parent_span_id": "a7b6436f",
+   "op": "gen_ai.execute_tool",
+   "name": "execute_tool submit_verdict",
+   "start_ms": 29752.7,
+   "duration_ms": 0.07
+  },
+  {
+   "span_id": "b046bd13",
+   "parent_span_id": "823bcf09",
+   "op": "phpatch.triage",
+   "name": "triage #130 sink_with_source_introduced",
+   "start_ms": 29753.5,
+   "duration_ms": 5215.11,
+   "verdict": "false_alarm",
+   "outcome": "verdict"
+  },
+  {
+   "span_id": "8de525a6",
+   "parent_span_id": "b046bd13",
+   "op": "gen_ai.chat",
+   "name": "chat claude-opus-5-5",
+   "start_ms": 29753.9,
+   "duration_ms": 1633.03,
+   "input_tokens": 2866,
+   "cached_input_tokens": 1078,
+   "output_tokens": 142,
+   "cost_usd": 0.0119916
+  },
+  {
+   "span_id": "9ca9bcee",
+   "parent_span_id": "b046bd13",
+   "op": "gen_ai.execute_tool",
+   "name": "execute_tool read_code",
+   "start_ms": 31390.1,
+   "duration_ms": 1.59
+  },
+  {
+   "span_id": "a43dc8e1",
+   "parent_span_id": "b046bd13",
+   "op": "gen_ai.chat",
+   "name": "chat claude-opus-5-5",
+   "start_ms": 31392.4,
+   "duration_ms": 3577.82,
+   "input_tokens": 4420,
+   "cached_input_tokens": 2862,
+   "output_tokens": 172,
+   "cost_usd": 0.0118004
+  },
+  {
+   "span_id": "a2c303b9",
+   "parent_span_id": "b046bd13",
+   "op": "gen_ai.execute_tool",
+   "name": "execute_tool submit_verdict",
+   "start_ms": 34975.4,
+   "duration_ms": 0.07
+  },
+  {
+   "span_id": "bb3488e1",
+   "parent_span_id": "823bcf09",
+   "op": "phpatch.tally",
+   "name": "tally verdicts",
+   "start_ms": 34976,
+   "duration_ms": 0.07
+  }
+ ],
+ "run": "before"
+}

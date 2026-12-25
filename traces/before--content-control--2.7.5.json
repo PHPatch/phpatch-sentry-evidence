@@ -1,0 +1,86 @@
+{
+ "plugin": "content-control",
+ "version_old": "2.7.4",
+ "version_new": "2.7.5",
+ "trace_id": "f717f3b7b2ef428398d1d71414a68768",
+ "sentry_environment": "known-fixes",
+ "agent_build": "1.2.8-tracing.4",
+ "started_at": "2026-12-22T16:09:35.300Z",
+ "span_count": 9,
+ "model_calls": 0,
+ "tool_errors": 0,
+ "spans": [
+  {
+   "span_id": "87a113e5",
+   "op": "gen_ai.invoke_agent",
+   "name": "invoke_agent phpatch-triage",
+   "start_ms": 0,
+   "duration_ms": 439.08
+  },
+  {
+   "span_id": "a067567e",
+   "parent_span_id": "87a113e5",
+   "op": "gen_ai.execute_tool",
+   "name": "execute_tool stage_pair",
+   "start_ms": 0.1,
+   "duration_ms": 308.6
+  },
+  {
+   "span_id": "9eec691d",
+   "parent_span_id": "87a113e5",
+   "op": "gen_ai.execute_tool",
+   "name": "execute_tool run_diffhunt",
+   "start_ms": 309.1,
+   "duration_ms": 129.85
+  },
+  {
+   "span_id": "b954b46c",
+   "parent_span_id": "9eec691d",
+   "op": "phpatch.diffhunt.fetch",
+   "name": "diffhunt fetch",
+   "start_ms": 380.9,
+   "duration_ms": 7.14
+  },
+  {
+   "span_id": "98894f2c",
+   "parent_span_id": "9eec691d",
+   "op": "phpatch.diffhunt.diff",
+   "name": "diffhunt diff",
+   "start_ms": 388,
+   "duration_ms": 21.84
+  },
+  {
+   "span_id": "acb77b0a",
+   "parent_span_id": "9eec691d",
+   "op": "phpatch.diffhunt.rules",
+   "name": "diffhunt rules",
+   "start_ms": 409.9,
+   "duration_ms": 22.7
+  },
+  {
+   "span_id": "a77cf1c0",
+   "parent_span_id": "9eec691d",
+   "op": "phpatch.diffhunt.score",
+   "name": "diffhunt score",
+   "start_ms": 432.6,
+   "duration_ms": 0.24
+  },
+  {
+   "span_id": "b639aa34",
+   "parent_span_id": "9eec691d",
+   "op": "phpatch.diffhunt.write",
+   "name": "diffhunt write",
+   "start_ms": 432.8,
+   "duration_ms": 0.7
+  },
+  {
+   "span_id": "b03e5824",
+   "parent_span_id": "87a113e5",
+   "op": "phpatch.tally",
+   "name": "tally verdicts",
+   "start_ms": 439.1,
+   "duration_ms": 0.02
+  }
+ ],
+ "run": "before"
+}
