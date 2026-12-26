@@ -51,7 +51,7 @@ span.op:gen_ai.invoke_agent tags[handoff.dropped,number]:>0
 span.op:phpatch.triage !phpatch.triage.outcome:verdict
 ```
 
-We ran the first and third queries on our own spans, with our own attribute names (`phpatch.fix_sites.found` and `phpatch.fix_sites.sent`). The first returned nothing for the fixed build, as it should. The third returned the same six reviews that the post reports. We have not left a monitor running long enough to report on it.
+We ran the first and third queries on our own spans, with our own attribute names (`phpatch.fix_sites.found` and `phpatch.fix_sites.sent`). The first returned nothing for the fixed build, as it should. The third returned the same six reviews that the post reports. A monitor with the first query now runs on our project. On December 25, a test hunt with the new rule switched off recorded 4 found and 0 sent, and the monitor opened an issue nine minutes later.
 
 ## Tests
 
