@@ -15,6 +15,8 @@ python3 verify.py
 | `verify.py` | Checks the traces, then prints the stage table, the costs and the limit table |
 | `limit-vs-cost.csv`, `catches-vs-cost.png` | Catches against cost at each limit |
 | `handoff-check/` | The small check for your own agent, with its tests and Sentry monitor queries |
+| `post-appendix.md` | The appendix of the post: the first test in full, the advisories, where each lost fix went and the details behind sections 4 to 7 |
+| `blind-test/` | The data behind sections 6 and 7 of the post, with its own README and hashes |
 | `SHA256SUMS` | A hash for every file |
 
 ## The three run sets
